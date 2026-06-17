@@ -1,0 +1,20 @@
+{
+  "name": "ts-hexagonal-starter-masterpiece",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@elysia/openapi": "^1.4.15",
+    "@faker-js/faker": "^10.4.0",
+    "@paralleldrive/cuid2": "^3.3.0",
+    "elysia": "^1.4.29",
+    "elysiajs": "^0.0.0",
+    "zod": "^4.4.3"
+  }
+}
